@@ -1,5 +1,5 @@
 # Data Professionals Survey Analysis – Power BI Dashboard
-![Data Professional Survey Breakdown](Images/dashboard-screenshot.png)
+![Data Professional Survey Breakdown](Images/Dashboard-Screenshot.png)
 ## 1. Project Overview
 
 This project involves the analysis and visualization of survey data collected from data professionals using Microsoft Power BI.
